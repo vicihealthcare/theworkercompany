@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white text-gray-900;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-blue-700 hover:bg-blue-800 text-white font-bold py-2 px-6 rounded transition;
+  }
+
+  .btn-secondary {
+    @apply bg-gray-800 hover:bg-gray-900 text-white font-bold py-2 px-6 rounded transition;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
